@@ -10,7 +10,7 @@ export const botConfig = {
 
     activities: [
       {
-        name: "Đang xem Netflix 🍿",
+        name: "Đang Chơi Đá",
         type: 0,
       },
       {
@@ -18,11 +18,11 @@ export const botConfig = {
         type: 2,
       },
       {
-        name: "Đang stalk mọi người 👀",
+        name: "Đang xem Netflix 🍿",
         type: 3,
       },
       {
-        name: "Đang né drama 💤",
+        name: "Ai sợ thì đi về",
         type: 0,
       },
     ],
